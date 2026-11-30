@@ -1,0 +1,19 @@
+Java 21.0.12.1 | CPU 4 | Warm-up 10 | Measurement 40
+
+ThreadPool: warm-up...
+ThreadPool: measurement...
+ThreadPool finished: 6.357 s, 6.29 ops/sec
+
+CompletableFuture: warm-up...
+CompletableFuture: measurement...
+CompletableFuture finished: 6.261 s, 6.39 ops/sec
+
+Virtual Threads: warm-up...
+Virtual Threads: measurement...
+Virtual Threads finished: 0.800 s, 50.03 ops/sec
+
+Comparative report (latency in ms, heap in MiB):
+Model                 Total(s)      ops/sec          p50          p95          p99  Peak JVM     Heap end
+ThreadPool               6.357         6.29      3228.02      5944.48      6357.12        20         8.83
+CompletableFuture        6.261         6.39      3174.29      6038.70      6261.01        20        11.57
+Virtual Threads          0.800        50.03       684.29       793.24       799.51        11        12.57

@@ -1,0 +1,19 @@
+Java 21.0.12.1 | CPU 4 | Warm-up 10 | Measurement 40
+
+ThreadPool: warm-up...
+ThreadPool: measurement...
+ThreadPool finished: 6.322 s, 6.33 ops/sec
+
+CF (async timer): warm-up...
+CF (async timer): measurement...
+CF (async timer) finished: 0.799 s, 50.04 ops/sec
+
+Virtual Threads: warm-up...
+Virtual Threads: measurement...
+Virtual Threads finished: 0.800 s, 49.99 ops/sec
+
+Comparative report (latency in ms, heap in MiB):
+Model                 Total(s)      ops/sec          p50          p95          p99  Peak JVM     Heap end
+ThreadPool               6.322         6.33      3482.61      6036.59      6321.73        20         8.83
+CF (async timer)         0.799        50.04       684.49       792.90       799.36        20        12.05
+Virtual Threads          0.800        49.99       685.04       793.23       800.08        11        13.05
