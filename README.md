@@ -29,4 +29,4 @@ cd lab4
 gradle clean test
 
 запуск навантажувальних тестувань:
-build/reports/tests/test/index.html
+gradle run
